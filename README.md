@@ -1,6 +1,6 @@
 # Part 15: AI Math & Deep Learning (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Machine Learning`, `Neural Networks`, `Loss Function`, `Gradient Descent`, এবং `Overfitting & Transformers` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Machine Learning`, `Neural Networks`, `Loss Function`, `Gradient Descent`, `Overfitting & Transformers`, এবং `Reinforcement Learning & AI Agents` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -8,3 +8,4 @@
 - **Lesson 02:** [Neural Network ও মানুষের মস্তিষ্ক](03-neural-network-from-scratch/lesson-02-neural-networks-and-human-brain.md) | [অডিও স্ক্রিপ্ট](03-neural-network-from-scratch/lesson-02-audio-script.txt)
 - **Lesson 03:** [Loss Function ও Gradient Descent — AI কীভাবে নিজের ভুল শুধরে বুদ্ধিমান হয়?](04-training-and-optimization/lesson-03-loss-gradient-descent-and-how-ai-fixes-mistakes.md) | [অডিও স্ক্রিপ্ট](04-training-and-optimization/lesson-03-audio-script.txt)
 - **Lesson 04:** [Overfitting, Underfitting ও Attention — AI কীভাবে বুঝে শেখে?](05-generalization-and-transformers/lesson-04-overfitting-underfitting-and-how-llms-predict-words.md) | [অডিও স্ক্রিপ্ট](05-generalization-and-transformers/lesson-04-audio-script.txt)
+- **Lesson 05:** [Reinforcement Learning ও AI Agents](06-reinforcement-learning-and-agents/lesson-05-reinforcement-learning-rewards-and-ai-agents.md) | [অডিও স্ক্রিপ্ট](06-reinforcement-learning-and-agents/lesson-05-audio-script.txt)
