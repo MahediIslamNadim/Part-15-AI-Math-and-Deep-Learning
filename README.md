@@ -1,6 +1,6 @@
 # Part 15: AI Math & Deep Learning (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Machine Learning`, `Neural Networks`, `Loss Function`, `Gradient Descent`, `Overfitting & Transformers`, `Reinforcement Learning & AI Agents`, এবং `RAG, Embeddings & Local LLMs` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Machine Learning`, `Neural Networks`, `Loss Function`, `Gradient Descent`, `Overfitting & Transformers`, `Reinforcement Learning & AI Agents`, `RAG, Embeddings & Local LLMs`, এবং `Fine-Tuning, LoRA & AI Evals` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -10,3 +10,4 @@
 - **Lesson 04:** [Overfitting, Underfitting ও Attention — AI কীভাবে বুঝে শেখে?](05-generalization-and-transformers/lesson-04-overfitting-underfitting-and-how-llms-predict-words.md) | [অডিও স্ক্রিপ্ট](05-generalization-and-transformers/lesson-04-audio-script.txt)
 - **Lesson 05:** [Reinforcement Learning ও AI Agents](06-reinforcement-learning-and-agents/lesson-05-reinforcement-learning-rewards-and-ai-agents.md) | [অডিও স্ক্রিপ্ট](06-reinforcement-learning-and-agents/lesson-05-audio-script.txt)
 - **Lesson 06:** [RAG, Embeddings ও Quantization (Local LLMs)](07-rag-and-local-llms/lesson-06-rag-embeddings-quantization-and-local-llms.md) | [অডিও স্ক্রিপ্ট](07-rag-and-local-llms/lesson-06-audio-script.txt)
+- **Lesson 07:** [Fine-Tuning, LoRA, Prompt Engineering ও AI Evaluation](08-fine-tuning-and-evals/lesson-07-fine-tuning-lora-prompt-engineering-and-ai-evals.md) | [অডিও স্ক্রিপ্ট](08-fine-tuning-and-evals/lesson-07-audio-script.txt)
