@@ -1,6 +1,6 @@
 # Part 15: AI Math & Deep Learning (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Machine Learning`, `Neural Networks`, `Loss Function`, `Gradient Descent`, `Overfitting & Transformers`, `Reinforcement Learning & AI Agents`, `RAG, Embeddings & Local LLMs`, `Fine-Tuning, LoRA & AI Evals`, এবং `Diffusion Models & Multimodal AI` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Machine Learning`, `Neural Networks`, `Loss Function`, `Gradient Descent`, `Overfitting & Transformers`, `Reinforcement Learning & AI Agents`, `RAG, Embeddings & Local LLMs`, `Fine-Tuning, LoRA & AI Evals`, `Diffusion Models & Multimodal AI`, এবং `Multi-Agent Systems, Tool Calling, MCP & AI Safety/Alignment` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -12,3 +12,4 @@
 - **Lesson 06:** [RAG, Embeddings ও Quantization (Local LLMs)](07-rag-and-local-llms/lesson-06-rag-embeddings-quantization-and-local-llms.md) | [অডিও স্ক্রিপ্ট](07-rag-and-local-llms/lesson-06-audio-script.txt)
 - **Lesson 07:** [Fine-Tuning, LoRA, Prompt Engineering ও AI Evaluation](08-fine-tuning-and-evals/lesson-07-fine-tuning-lora-prompt-engineering-and-ai-evals.md) | [অডিও স্ক্রিপ্ট](08-fine-tuning-and-evals/lesson-07-audio-script.txt)
 - **Lesson 08:** [Diffusion Models ও Multimodal AI — AI কীভাবে ছবি, অডিও ও ভিডিও তৈরি করে?](09-multimodal-and-diffusion-ai/lesson-08-diffusion-models-multimodal-ai-and-how-ai-generates-images-audio.md) | [অডিও স্ক্রিপ্ট](09-multimodal-and-diffusion-ai/lesson-08-audio-script.txt)
+- **Lesson 09:** [Multi-Agent Systems, Tool Calling, MCP ও AI Safety/Alignment](10-ai-agents-tool-use-and-safety/lesson-09-multi-agent-systems-tool-calling-mcp-and-ai-alignment.md) | [অডিও স্ক্রিপ্ট](10-ai-agents-tool-use-and-safety/lesson-09-audio-script.txt)
